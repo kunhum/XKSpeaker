@@ -1,0 +1,6 @@
+framework module XKSpeaker {
+  umbrella header "XKSpeaker-umbrella.h"
+
+  export *
+  module * { export * }
+}

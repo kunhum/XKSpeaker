@@ -1,0 +1,6 @@
+framework module Pods_XKSpeaker_Example {
+  umbrella header "Pods-XKSpeaker_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

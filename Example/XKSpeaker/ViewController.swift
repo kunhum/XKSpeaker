@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import XKSpeaker
 
 class ViewController: UIViewController {
 
@@ -20,5 +21,10 @@ class ViewController: UIViewController {
         // Dispose of any resources that can be recreated.
     }
 
+    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        super.touchesBegan(touches, with: event)
+        
+        XKSpeaker.shared.speak("你好，有新订单咯")
+    }
 }
 

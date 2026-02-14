@@ -1,0 +1,22 @@
+{
+  "name": "XKSpeaker",
+  "version": "0.1.0",
+  "summary": "A short description of XKSpeaker.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/kunhum/XKSpeaker",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "kunhum": "kunhum@163.com"
+  },
+  "source": {
+    "git": "https://github.com/kunhum/XKSpeaker.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "XKSpeaker/Classes/**/*"
+}

@@ -1,0 +1,16 @@
+PODS:
+  - XKSpeaker (0.1.0)
+
+DEPENDENCIES:
+  - XKSpeaker (from `../`)
+
+EXTERNAL SOURCES:
+  XKSpeaker:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  XKSpeaker: 2f090c1a1907368f5ea63b96d36f476b7598ede7
+
+PODFILE CHECKSUM: b9d0fdc4605a22efde6221baea11df559e325d68
+
+COCOAPODS: 1.16.2
